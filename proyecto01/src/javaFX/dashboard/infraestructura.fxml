@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.chart.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="javaFX.dashboard.controladorInfraestructura"
+      spacing="15" style="-fx-padding: 15;">
+
+    <Label text="Infraestructura de Estaciones de Energía" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <GridPane fx:id="kpiGrid" hgap="10" vgap="10" prefHeight="80">
+    </GridPane>
+
+    <!-- Contenedor para tabla y gráfico lado a lado -->
+    <HBox spacing="15" prefHeight="250">
+        <!-- Tabla de estaciones -->
+        <VBox spacing="5" prefWidth="400">
+            <Label text="Estaciones de Energía" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <TableView fx:id="estacionesTable" prefHeight="220" prefWidth="400">
+            </TableView>
+        </VBox>
+
+        <!-- Gráfico de disponibilidad -->
+        <VBox spacing="5" prefWidth="400">
+            <Label text="Disponibilidad de Estaciones" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <BarChart fx:id="estacionesChart" prefHeight="220" prefWidth="400">
+                <xAxis>
+                    <CategoryAxis side="BOTTOM" />
+                </xAxis>
+                <yAxis>
+                    <NumberAxis side="LEFT" />
+                </yAxis>
+            </BarChart>
+        </VBox>
+    </HBox>
+
+    <VBox fx:id="contenedorAlertas" spacing="5" prefHeight="120">
+        <Label text="Alertas" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+    </VBox>
+
+    <Button text="Refrescar Datos" onAction="#handleRefresh"
+            style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 8 16;"/>
+</VBox>

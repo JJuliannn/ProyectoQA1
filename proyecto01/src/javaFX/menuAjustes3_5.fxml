@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="javaFX.controladorAjustes3_5">
+   <children>
+      <Label layoutX="224.0" layoutY="14.0" prefHeight="55.0" prefWidth="152.0" text="Menu de ajustes">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="12.0" layoutY="55.0" prefHeight="31.0" prefWidth="569.0" text="Reglas" textAlignment="CENTER">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="39.0" layoutY="118.0" prefHeight="31.0" prefWidth="197.0" text="Bateria minima Robot Asistente" textAlignment="CENTER">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="12.0" layoutY="55.0" prefHeight="31.0" prefWidth="569.0" text="Reglas" textAlignment="CENTER">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Spinner fx:id="bateriaRobot" layoutX="39.0" layoutY="177.0" />
+      <CheckBox fx:id="Robot0Per" layoutX="39.0" layoutY="149.0" mnemonicParsing="false" onAction="#setBateriaMinRobot" text="No" />
+      <Label alignment="CENTER" layoutX="395.0" layoutY="115.0" prefHeight="31.0" prefWidth="137.0" text="Bateria minima Drone" textAlignment="CENTER">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Spinner fx:id="bateriaDrone" layoutX="395.0" layoutY="176.0" />
+      <CheckBox fx:id="Drone0Per" layoutX="395.0" layoutY="146.0" mnemonicParsing="false" onAction="#setBateriaMinDrone" text="No" />
+      <Label alignment="CENTER" layoutX="198.0" layoutY="221.0" prefHeight="31.0" prefWidth="197.0" text="Umbral alertas Robots" textAlignment="CENTER">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Spinner fx:id="umbralRobot" layoutX="222.0" layoutY="283.0" />
+      <CheckBox fx:id="Umbral0Per" layoutX="198.0" layoutY="252.0" mnemonicParsing="false" onAction="#setUmbralMinRobot" text="No" />
+   </children>
+</AnchorPane>

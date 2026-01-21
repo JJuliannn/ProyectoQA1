@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="320.0" prefWidth="569.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="javaFX.controladorAjustes">
+   <children>
+      <Label alignment="CENTER" layoutX="4.0" layoutY="14.0" prefHeight="31.0" prefWidth="569.0" text="Menu de ajustes" textAlignment="CENTER">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Button layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#switchMenuBienvenida" prefHeight="12.0" prefWidth="72.0" text="Menu principal">
+         <font>
+            <Font size="9.0" />
+         </font>
+      </Button>
+      <CheckBox fx:id="RandomEdificios" layoutX="50.0" layoutY="151.0" mnemonicParsing="false" onAction="#setRandomEdificios" text="Random" />
+      <ChoiceBox fx:id="Edificios" layoutX="50.0" layoutY="176.0" onAction="#setRandomEdificios" prefWidth="150.0" />
+      <Label alignment="CENTER" layoutX="50.0" layoutY="120.0" prefHeight="31.0" prefWidth="150.0" text="Cantidad de edificios" textAlignment="CENTER">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <CheckBox fx:id="RandomEstaciones" layoutX="366.0" layoutY="151.0" mnemonicParsing="false" onAction="#setRandomEstaciones" text="Random" />
+      <ChoiceBox fx:id="Estaciones" layoutX="366.0" layoutY="176.0" onAction="#setRandomEstaciones" prefWidth="150.0" />
+      <Label alignment="CENTER" layoutX="366.0" layoutY="120.0" prefHeight="31.0" prefWidth="150.0" text="Cantidad de estaciones" textAlignment="CENTER">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button fx:id="boton1" layoutX="487.0" layoutY="287.0" mnemonicParsing="false" onAction="#switchMenuAjustes1_5" prefHeight="12.0" prefWidth="72.0" text="Siguiente">
+         <font>
+            <Font size="9.0" />
+         </font>
+      </Button>
+      <Label alignment="CENTER" layoutX="4.0" layoutY="45.0" prefHeight="31.0" prefWidth="569.0" text="Edificios" textAlignment="CENTER">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

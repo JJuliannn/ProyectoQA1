@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.Tab?>
+
+<TabPane xmlns="http://javafx.com/javafx"
+         xmlns:fx="http://javafx.com/fxml"
+         fx:controller="javaFX.dashboard.controladorDashboard"
+         tabClosingPolicy="UNAVAILABLE"
+         prefWidth="1200" prefHeight="800">
+
+    <tabs>
+        <Tab text="Energía">
+            <fx:include source="energia.fxml" />
+        </Tab>
+        <Tab text="Infraestructura">
+            <fx:include source="infraestructura.fxml" />
+        </Tab>
+        <Tab text="Ocupación">
+            <fx:include source="ocupacion.fxml" />
+        </Tab>
+        <Tab text="Incidentes">
+            <fx:include source="incidentes.fxml" />
+        </Tab>
+    </tabs>
+</TabPane>
